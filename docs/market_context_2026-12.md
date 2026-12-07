@@ -1,6 +1,6 @@
 # Market context for the offtake risk (refreshed 7 December 2026)
 
-This note records what was checked and what was not. The LCOE results in the README do not depend on it. It supports the bankability questions.
+This note records what was checked and what was not. The PVsyst energy figures do not depend on it. It supports the offtake and bankability questions in docs/investment_case.md.
 
 ## Verified from the source page
 
@@ -25,6 +25,6 @@ These could not be read directly (the sites refused automated access). Treat the
 
 ## What to do next
 
-1. Obtain the current EPRA or Ministry of Energy notice on procurement and benchmark tariffs, and update the README comparison.
+1. Obtain the current EPRA or Ministry of Energy notice on procurement and benchmark tariffs, and update docs/investment_case.md.
 2. Replace the stylised wind profile with metered data if it can be obtained.
 3. Ask for the system operator's evacuation study before treating 400 MW as a limit.
