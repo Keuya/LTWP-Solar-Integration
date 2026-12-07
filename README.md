@@ -50,6 +50,7 @@ Important units: 400 kV describes voltage. It is not a 400 MW transfer limit. Ex
 - [Illustrative proxy week](data/illustrative_proxy_week.csv): NASA POWER-based seven-day proxy, with clearly labelled turbine/PV conversion assumptions.
 - docs/investment_case.md: diligence plan, commercial structures and project-finance model requirements.
 - docs/evidence_register.csv: source-backed claims, limitations and evidence requests.
+- [Market context, December 2026](docs/market_context_2026-12.md): verified and unverified offtaker-payment and tariff-framework facts, and what was not found.
 - data/PVsyst_Simulation_Results.csv: existing PVsyst output retained from the earlier study.
 
 ## Run the dispatch screen
